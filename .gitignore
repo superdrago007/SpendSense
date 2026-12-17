@@ -1,0 +1,49 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Build outputs and caches
+dist/
+build/
+.vite/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases, logs, and editor files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.code-workspace
+README_FOR_ME.md
+
+# Private local Codex project memory
+/PROJECT_MEMORY.md
